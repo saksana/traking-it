@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "myfont";
+  src: url("../font/NotoSansLao-Regular.ttf");
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "myfont";
+  font-size: 0.9rem;
+}
+body{
+  background-color: #fcfcfc;
+}
+
